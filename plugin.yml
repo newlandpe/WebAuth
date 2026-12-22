@@ -1,5 +1,5 @@
 name: WebAuth
-main: ChernegaSergiy\WebAuth\Main
+main: Newlandpe\WebAuth\Main
 version: 1.0.0
 api: 5.0.0
 author: ChernegaSergiy

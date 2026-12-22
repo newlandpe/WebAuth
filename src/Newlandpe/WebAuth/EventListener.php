@@ -24,7 +24,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\WebAuth;
+namespace Newlandpe\WebAuth;
 
 use pocketmine\event\Listener;
 use pocketmine\event\player\PlayerChatEvent;

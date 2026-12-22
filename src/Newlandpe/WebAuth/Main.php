@@ -24,7 +24,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\WebAuth;
+namespace Newlandpe\WebAuth;
 
 use Hebbinkpro\WebServer\http\message\HttpRequest;
 use Hebbinkpro\WebServer\http\message\HttpResponse;

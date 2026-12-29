@@ -1,6 +1,4 @@
-<img src=".github/logo.png" align="right" width="128" alt="WebAuth logo">
-
-# WebAuth
+# <img src=".github/logo.png" align="right" width="128" alt="WebAuth logo">WebAuth
 
 > [!CAUTION]
 > **Proof-of-Concept Software Notice**

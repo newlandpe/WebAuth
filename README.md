@@ -1,4 +1,4 @@
-# <img src=".github/logo.png" align="right" width="128" alt="WebAuth logo">WebAuth
+# <img src=".github/logo.png" align="right" width="128" alt="WebAuth logo">WebAuth [![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/WebAuth/WebAuth)](https://poggit.pmmp.io/ci/newlandpe/WebAuth/WebAuth)
 
 > [!CAUTION]
 > **Proof-of-Concept Software Notice**
@@ -9,8 +9,6 @@
 > - This software is **not** offered as a stable, evolutionary solution or a finished product.
 >
 > Use it at your own risk.
-
-[![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/WebAuth/WebAuth)](https://poggit.pmmp.io/ci/newlandpe/WebAuth/WebAuth)
 
 A simple web-based authentication panel for PocketMine-MP, providing basic account management functionalities through a web interface.
 
